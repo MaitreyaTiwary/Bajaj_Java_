@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "name": "bfh",
+      "type": "com.bfh.qualifier.config.AppProperties",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "bfh.email",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    },
+    {
+      "name": "bfh.final-query-even",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    },
+    {
+      "name": "bfh.final-query-odd",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    },
+    {
+      "name": "bfh.generate-url",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties",
+      "defaultValue": "https:\/\/bfhldevapigw.healthrx.co.in\/hiring\/generateWebhook\/JAVA"
+    },
+    {
+      "name": "bfh.name",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    },
+    {
+      "name": "bfh.reg-no",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties"
+    },
+    {
+      "name": "bfh.submit-url",
+      "type": "java.lang.String",
+      "sourceType": "com.bfh.qualifier.config.AppProperties",
+      "defaultValue": "https:\/\/bfhldevapigw.healthrx.co.in\/hiring\/testWebhook\/JAVA"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,8 @@
+com\bfh\qualifier\model\SubmitSolutionRequest.class
+com\bfh\qualifier\config\AppProperties.class
+com\bfh\qualifier\model\GenerateWebhookResponse.class
+com\bfh\qualifier\Application.class
+com\bfh\qualifier\service\QualifierRunner.class
+META-INF\spring-configuration-metadata.json
+com\bfh\qualifier\config\RestClientConfig.class
+com\bfh\qualifier\model\GenerateWebhookRequest.class
